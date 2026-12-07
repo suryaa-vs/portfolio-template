@@ -9,6 +9,7 @@ import WeatherNetwork from './components/WeatherNetwork';
 import Timeline from './components/Timeline';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import { Analytics } from '@vercel/analytics/react';
 
 const SECTION_IDS = ['hero', 'expertise', 'projects', 'weather-network', 'history', 'contact'];
 
@@ -83,6 +84,10 @@ function App() {
       </main>
 
       <Footer />
+
+      <Analytics />
+
+      {/* Animated Toast Notification */}
 
       {/* Animated Toast Notification */}
       <div className={`toast-pill ${toast ? 'is-visible' : ''}`} role="status" aria-live="polite">
